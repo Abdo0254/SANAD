@@ -9,8 +9,6 @@
 - Sara Mohmed Hassan Mohmed
 - mohamed mahmoud mohamed gad 
 - Nouran Yasser Elsayed Hallawa 
-- Yara Hassan Maher Hassan
-- Yara Hassan Maher Hassan 
 
 
  ## - Instructor: Eng. Mohamed Kamar
@@ -50,15 +48,7 @@ Sitemap & Information Architecture
 
 User Flow & Task Flow
 
-4. -  Yara Hassan Maher Hassan
-
-Sketching & Wireframing
-
-Sketches
-
-Low-Fidelity Wireframes
-
-5. -  Nouran Yasser Elsayed Hallawa
+4. -  Nouran Yasser Elsayed Hallawa
 
 UI Design & Branding
 
@@ -68,7 +58,7 @@ UI Screens
 
 Visual Style
 
-6. -  Fatma Mohamed Alsaeed Alalfy
+5. -  Fatma Mohamed Alsaeed Alalfy
 Design System & Prototyping
 
 Components & Design System
